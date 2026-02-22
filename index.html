@@ -1,0 +1,177 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Festivite</title>
+    <meta name="description" content="">
+    <meta name="theme-color" content="#FFFFFF">
+    <link rel="icon" type="image/x-icon" href="">
+
+    <meta property="og:title" content="Page" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" type="text/css" href="inputs.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body class="p-5 max-w-2xl mx-auto text-stone-400">
+    <header>
+        <h1 class="text-3xl font-bold text-stone-700">Crie seu convite</h1>
+    </header>
+    <main>
+        <form class="mt-5 py-3">
+            <fieldset>
+                <legend class="text-lg font-bold text-stone-700 flex items-center"><i class="mr-1 ph ph-info"></i> Informações do evento</legend>
+                <p class="text-md mt-1">Ajude os convidados a entenderem melhor o evento que você está organizando</p>
+            
+                <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="titulo">Título</label>
+                <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="titulo" id="titulo" placeholder="Nome do evento" required>
+            
+                <div class="grid grid-cols-2">
+                    <div class="mr-2">
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="data">Início</label>
+                        <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="data" id="data" placeholder="dd/mm/aaaa, --:--" required>
+                    </div>
+                    <div class="ml-2">
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="hora">Fim</label>
+                        <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="hora" id="hora" placeholder="dd/mm/aaaa, --:--" required>
+                    </div>
+
+                    <div>
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="hora">Tipo</label>
+                        <div class="mr-2 grid grid-cols-2">
+                            <input class="peer hidden" type="radio" name="tipo" id="presencial" value="presencial">
+                            <label class="p-1 text-stone-300 text-center cursor-pointer border border-stone-200 rounded-tl-lg rounded-bl-lg peer-checked:bg-stone-100
+                            peer-checked:text-stone-400 transition-colors" for="presencial"><i class="relative top-0.5 ph ph-users mr-2"></i>Presencial</label>
+
+                            <input checked class="peer hidden" type="radio" name="tipo" id="online" value="online">
+                            <label class="p-1 text-stone-300 text-center cursor-pointer border border-stone-200 rounded-tr-lg rounded-br-lg peer-checked:bg-stone-100
+                            peer-checked:text-stone-400 transition-colors" for="online"><i class="mr-1 relative top-0.5 ph ph-globe"></i>Online</label>
+                        </div>
+                    </div>
+                    <div class="ml-2">
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="local">Local</label>
+                        <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="local" id="local" placeholder="Link ou endereço" required>
+                    </div>  
+                </div>
+
+                <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="descricao">Descrição</label>
+                <textarea class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1 outline-none" rows="4" name="descricao" id="descricao" placeholder="Escreva sobre os detalhes do evento">
+                </textarea>
+            </fieldset>
+
+            <fieldset class="mt-10">
+                <legend class="text-lg font-bold text-stone-700 flex items-center"><i class="mr-1 ph ph-palette"></i>Personalização</legend>
+                <p class="text-md mt-1">Defina como será o visual do seu convite</p>
+
+                <label class="text-stone-700 mt-5 mb-4 block text-sm font-bold" for="hora">Cor principal</label>
+                <div class="flex justify-start gap-3">
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="vermelho" value="vermelho">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-red-500" for="vermelho"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="laranja" value="laranja">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-orange-500" for="laranja"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="amarelo" value="amarelo">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-yellow-500" for="amarelo"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="limão" value="limão">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-lime-500" for="limão"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="verde" value="verde">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-green-500" for="verde"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="água" value="água">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-teal-500" for="água"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="azul" value="azul">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-blue-500" for="azul"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="anil" value="anil">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-indigo-500" for="anil"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="violeta" value="violeta">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-purple-500" for="violeta"></label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="cor" id="rosa" value="rosa">
+                        <label class="cursor-pointer peer-checked:border-stone-400 peer-checked:border-3 border border-solid border-stone-200 px-4 py-2 rounded-lg bg-pink-500" for="rosa"></label>
+                    </div>    
+                </div>
+
+                <label class="text-stone-700 mt-6 mb-2 block text-sm font-bold" for="hora">Tema do evento</label>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    <div>
+                        <input class="peer hidden" type="radio" name="tema" id="aniversario" value="aniversario">
+                        <label class="cursor-pointer border border-stone-200 rounded-lg block text-center peer-checked:bg-stone-100 peer-checked:border-3 peer-checked:border-stone-200 p-2" for="aniversario">
+                            <img class="overflow-hidden rounded-lg sm:h-30 md:h-20 w-full" src="https://melhorcomdeus.com.br/wp-content/uploads/2022/03/mensagens-de-feliz-aniversario.jpg" alt="">
+                            <p class="mt-2 text-stone-400">Aniversário</p>
+                        </label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="tema" id="casamento" value="casamento">
+                        <label class="cursor-pointer border border-stone-200 rounded-lg block text-center peer-checked:bg-stone-100 peer-checked:border-3 peer-checked:border-stone-200 p-2" for="casamento">
+                            <img class="overflow-hidden rounded-lg sm:h-30 md:h-20 w-full" src="https://www.psicologo.com.br/wp-content/uploads/casamento-feliz-um-guia-para-casamentos-felizes.jpg" alt="">
+                            <p class="mt-2 text-stone-400">Casamento</p>
+                        </label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="tema" id="formatura" value="formatura">
+                        <label class="cursor-pointer border border-stone-200 rounded-lg block text-center peer-checked:bg-stone-100 peer-checked:border-3 peer-checked:border-stone-200 p-2" for="formatura">
+                            <img class="overflow-hidden rounded-lg sm:h-30 md:h-20 w-full" src="data:image/jpeg;base64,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" alt="">
+                            <p class="mt-2 text-stone-400">Formatura</p>
+                        </label>
+                    </div>
+                    <div>
+                        <input class="peer hidden" type="radio" name="tema" id="outro" value="outro">
+                        <label class="cursor-pointer border border-stone-200 rounded-lg block text-center peer-checked:bg-stone-100 peer-checked:border-3 peer-checked:border-stone-200 p-2" for="outro">
+                            <img class="overflow-hidden rounded-lg sm:h-30 md:h-20 w-full" src="https://img3.stockfresh.com/files/o/opicobello/m/32/9077628_stock-vector-seamless-colored-confetti-background.jpg" alt="">
+                            <p class="mt-2 text-stone-400">Outro</p>
+                        </label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset class="mt-10">
+                <legend class="text-lg font-bold text-stone-700 flex items-center"><i class="mr-1 ph ph-address-book"></i> Dados para contato</legend>
+                <p class="text-md mt-1">Ajude os convidados a entrar em contato</p>
+            
+                <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="nome">Nome</label>
+                <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="nome" id="nome" placeholder="Nome completo" required>
+            
+                <div class="grid grid-cols-2">
+                    <div class="mr-2">
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="data">E-mail</label>
+                        <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="email" name="email" id="data" placeholder="exemplo@gmail.com" required>
+                    </div>
+                    <div class="ml-2">
+                        <label class="text-stone-700 mt-5 mb-1 block text-sm font-bold" for="numero">Telefone</label>
+                        <input class="w-full border border-solid border-stone-200 rounded-lg px-3 py-1" type="text" name="numero" id="numero" placeholder="(99) 99999-9999" required>
+                    </div>
+            </fieldset>
+
+            <button type="submit" class="mt-10 w-full bg-stone-700 text-white py-2 rounded-lg hover:bg-stone-600 transition-colors">Criar convite</button>
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
